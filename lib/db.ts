@@ -93,6 +93,14 @@ export async function recentSources(limit: number): Promise<Source[]> {
     .slice(0, limit);
 }
 
+/** Many incidents in one round-trip (the feed needs ~30; one query each took seconds against a remote database). */
+export async function getIncidents(ids: string[]): Promise<Incident[]> {
+  if (!ids.length) return [];
+  if (sb) return must(await sb.from("incidents").select("*").in("id", ids));
+  const want = new Set(ids);
+  return load().incidents.filter((i) => want.has(i.id));
+}
+
 export async function sourcesForIncident(incidentId: string): Promise<Source[]> {
   if (sb) return must(await sb.from("sources").select("*").eq("incident_id", incidentId).order("published_at"));
   return load().sources.filter((s) => s.incident_id === incidentId);
