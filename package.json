@@ -1,0 +1,42 @@
+{
+  "name": "vigilance",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "test": "node --test tests/logic.test.ts",
+    "ingest": "node --env-file-if-exists=.env.local scripts/ingest.ts",
+    "backfill": "node --env-file-if-exists=.env.local scripts/ingest.ts --days 30 --limit 400",
+    "places": "node scripts/build-places.mjs"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.20.0",
+    "@supabase/supabase-js": "^2.120.0",
+    "fast-xml-parser": "^5.12.1",
+    "ggwave": "^0.4.0",
+    "leaflet": "^1.9.4",
+    "leaflet.heat": "^1.0.1",
+    "lucide-react": "^1.76.0",
+    "next": "16.5.1",
+    "qrcode": "^1.5.4",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "react-leaflet": "^5.0.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/turbopack": "4.3.3",
+    "@types/leaflet": "^1.9.23",
+    "@types/node": "^20",
+    "@types/qrcode": "^1.5.6",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^10",
+    "eslint-config-next": "16.5.1",
+    "tailwindcss": "4.3.3",
+    "typescript": "^5"
+  },
+  "type": "module"
+}

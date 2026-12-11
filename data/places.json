@@ -1,0 +1,1966 @@
+[
+ {
+  "name": "Dhaka",
+  "aliases": [
+   "Dhaka",
+   "ঢাকা"
+  ],
+  "kind": "district",
+  "lat": 23.78049,
+  "lng": 90.3583
+ },
+ {
+  "name": "Gazipur",
+  "aliases": [
+   "Gazipur",
+   "গাজীপুর"
+  ],
+  "kind": "district",
+  "lat": 24.09302,
+  "lng": 90.41042
+ },
+ {
+  "name": "Narayanganj",
+  "aliases": [
+   "Narayanganj",
+   "নারায়ণগঞ্জ",
+   "নারায়ণগঞ্জ"
+  ],
+  "kind": "district",
+  "lat": 23.7203,
+  "lng": 90.61262
+ },
+ {
+  "name": "Narsingdi",
+  "aliases": [
+   "Narsingdi",
+   "নরসিংদী"
+  ],
+  "kind": "district",
+  "lat": 24.02383,
+  "lng": 90.81635
+ },
+ {
+  "name": "Munshiganj",
+  "aliases": [
+   "Munshiganj",
+   "মুন্সীগঞ্জ",
+   "মুন্সিগঞ্জ"
+  ],
+  "kind": "district",
+  "lat": 23.52555,
+  "lng": 90.44143
+ },
+ {
+  "name": "Manikganj",
+  "aliases": [
+   "Manikganj",
+   "মানিকগঞ্জ"
+  ],
+  "kind": "district",
+  "lat": 23.83298,
+  "lng": 89.96669
+ },
+ {
+  "name": "Tangail",
+  "aliases": [
+   "Tangail",
+   "টাঙ্গাইল"
+  ],
+  "kind": "district",
+  "lat": 24.3764,
+  "lng": 90.00787
+ },
+ {
+  "name": "Kishoreganj",
+  "aliases": [
+   "Kishoreganj",
+   "কিশোরগঞ্জ"
+  ],
+  "kind": "district",
+  "lat": 24.34081,
+  "lng": 90.92768
+ },
+ {
+  "name": "Faridpur",
+  "aliases": [
+   "Faridpur",
+   "ফরিদপুর"
+  ],
+  "kind": "district",
+  "lat": 23.46492,
+  "lng": 89.86195
+ },
+ {
+  "name": "Gopalganj",
+  "aliases": [
+   "Gopalganj",
+   "গোপালগঞ্জ"
+  ],
+  "kind": "district",
+  "lat": 23.10342,
+  "lng": 89.90785
+ },
+ {
+  "name": "Madaripur",
+  "aliases": [
+   "Madaripur",
+   "মাদারীপুর"
+  ],
+  "kind": "district",
+  "lat": 23.23401,
+  "lng": 90.14461
+ },
+ {
+  "name": "Shariatpur",
+  "aliases": [
+   "Shariatpur",
+   "শরীয়তপুর",
+   "শরীয়তপুর"
+  ],
+  "kind": "district",
+  "lat": 23.23554,
+  "lng": 90.43344
+ },
+ {
+  "name": "Rajbari",
+  "aliases": [
+   "Rajbari",
+   "রাজবাড়ী"
+  ],
+  "kind": "district",
+  "lat": 23.73984,
+  "lng": 89.57041
+ },
+ {
+  "name": "Chattogram",
+  "aliases": [
+   "Chattogram",
+   "চট্টগ্রাম",
+   "Chittagong"
+  ],
+  "kind": "district",
+  "lat": 22.42254,
+  "lng": 91.73129
+ },
+ {
+  "name": "Cox's Bazar",
+  "aliases": [
+   "Cox's Bazar",
+   "কক্সবাজার"
+  ],
+  "kind": "district",
+  "lat": 21.442,
+  "lng": 91.98125
+ },
+ {
+  "name": "Cumilla",
+  "aliases": [
+   "Cumilla",
+   "কুমিল্লা",
+   "Comilla"
+  ],
+  "kind": "district",
+  "lat": 23.4208,
+  "lng": 91.07946
+ },
+ {
+  "name": "Feni",
+  "aliases": [
+   "Feni",
+   "ফেনী"
+  ],
+  "kind": "district",
+  "lat": 23.01276,
+  "lng": 91.40492
+ },
+ {
+  "name": "Noakhali",
+  "aliases": [
+   "Noakhali",
+   "নোয়াখালী",
+   "নোয়াখালী"
+  ],
+  "kind": "district",
+  "lat": 22.25408,
+  "lng": 91.17144
+ },
+ {
+  "name": "Lakshmipur",
+  "aliases": [
+   "Lakshmipur",
+   "লক্ষ্মীপুর"
+  ],
+  "kind": "district",
+  "lat": 22.82986,
+  "lng": 90.83719
+ },
+ {
+  "name": "Chandpur",
+  "aliases": [
+   "Chandpur",
+   "চাঁদপুর"
+  ],
+  "kind": "district",
+  "lat": 23.24821,
+  "lng": 90.80517
+ },
+ {
+  "name": "Brahmanbaria",
+  "aliases": [
+   "Brahmanbaria",
+   "ব্রাহ্মণবাড়িয়া",
+   "ব্রাহ্মণবাড়িয়া"
+  ],
+  "kind": "district",
+  "lat": 23.9606,
+  "lng": 91.11909
+ },
+ {
+  "name": "Rangamati",
+  "aliases": [
+   "Rangamati",
+   "রাঙ্গামাটি",
+   "রাঙামাটি"
+  ],
+  "kind": "district",
+  "lat": 22.65099,
+  "lng": 92.14471
+ },
+ {
+  "name": "Khagrachhari",
+  "aliases": [
+   "Khagrachhari",
+   "খাগড়াছড়ি",
+   "খাগড়াছড়ি"
+  ],
+  "kind": "district",
+  "lat": 22.84983,
+  "lng": 91.8407
+ },
+ {
+  "name": "Bandarban",
+  "aliases": [
+   "Bandarban",
+   "বান্দরবান"
+  ],
+  "kind": "district",
+  "lat": 21.77698,
+  "lng": 92.19478
+ },
+ {
+  "name": "Sylhet",
+  "aliases": [
+   "Sylhet",
+   "সিলেট"
+  ],
+  "kind": "district",
+  "lat": 24.88974,
+  "lng": 91.96722
+ },
+ {
+  "name": "Moulvibazar",
+  "aliases": [
+   "Moulvibazar",
+   "মৌলভীবাজার"
+  ],
+  "kind": "district",
+  "lat": 24.48515,
+  "lng": 91.88021
+ },
+ {
+  "name": "Habiganj",
+  "aliases": [
+   "Habiganj",
+   "হবিগঞ্জ"
+  ],
+  "kind": "district",
+  "lat": 24.33458,
+  "lng": 91.42121
+ },
+ {
+  "name": "Sunamganj",
+  "aliases": [
+   "Sunamganj",
+   "সুনামগঞ্জ"
+  ],
+  "kind": "district",
+  "lat": 24.88681,
+  "lng": 91.39325
+ },
+ {
+  "name": "Rajshahi",
+  "aliases": [
+   "Rajshahi",
+   "রাজশাহী"
+  ],
+  "kind": "district",
+  "lat": 24.4175,
+  "lng": 88.62804
+ },
+ {
+  "name": "Natore",
+  "aliases": [
+   "Natore",
+   "নাটোর"
+  ],
+  "kind": "district",
+  "lat": 24.39516,
+  "lng": 89.09136
+ },
+ {
+  "name": "Naogaon",
+  "aliases": [
+   "Naogaon",
+   "নওগাঁ"
+  ],
+  "kind": "district",
+  "lat": 24.87347,
+  "lng": 88.73758
+ },
+ {
+  "name": "Chapainawabganj",
+  "aliases": [
+   "Chapainawabganj",
+   "চাঁপাইনবাবগঞ্জ"
+  ],
+  "kind": "district",
+  "lat": 24.60154,
+  "lng": 88.28556
+ },
+ {
+  "name": "Pabna",
+  "aliases": [
+   "Pabna",
+   "পাবনা"
+  ],
+  "kind": "district",
+  "lat": 24.08425,
+  "lng": 89.34446
+ },
+ {
+  "name": "Sirajganj",
+  "aliases": [
+   "Sirajganj",
+   "সিরাজগঞ্জ"
+  ],
+  "kind": "district",
+  "lat": 24.39936,
+  "lng": 89.53158
+ },
+ {
+  "name": "Bogura",
+  "aliases": [
+   "Bogura",
+   "বগুড়া",
+   "বগুড়া",
+   "Bogra"
+  ],
+  "kind": "district",
+  "lat": 24.83467,
+  "lng": 89.33416
+ },
+ {
+  "name": "Joypurhat",
+  "aliases": [
+   "Joypurhat",
+   "জয়পুরহাট",
+   "জয়পুরহাট"
+  ],
+  "kind": "district",
+  "lat": 25.06605,
+  "lng": 89.09226
+ },
+ {
+  "name": "Khulna",
+  "aliases": [
+   "Khulna",
+   "খুলনা"
+  ],
+  "kind": "district",
+  "lat": 22.20712,
+  "lng": 89.43017
+ },
+ {
+  "name": "Jashore",
+  "aliases": [
+   "Jashore",
+   "যশোর",
+   "Jessore"
+  ],
+  "kind": "district",
+  "lat": 23.08424,
+  "lng": 89.12469
+ },
+ {
+  "name": "Satkhira",
+  "aliases": [
+   "Satkhira",
+   "সাতক্ষীরা"
+  ],
+  "kind": "district",
+  "lat": 22.15658,
+  "lng": 89.19199
+ },
+ {
+  "name": "Bagerhat",
+  "aliases": [
+   "Bagerhat",
+   "বাগেরহাট"
+  ],
+  "kind": "district",
+  "lat": 22.19672,
+  "lng": 89.71176
+ },
+ {
+  "name": "Narail",
+  "aliases": [
+   "Narail",
+   "নড়াইল",
+   "নড়াইল"
+  ],
+  "kind": "district",
+  "lat": 23.13626,
+  "lng": 89.5474
+ },
+ {
+  "name": "Magura",
+  "aliases": [
+   "Magura",
+   "মাগুরা"
+  ],
+  "kind": "district",
+  "lat": 23.46748,
+  "lng": 89.45879
+ },
+ {
+  "name": "Jhenaidah",
+  "aliases": [
+   "Jhenaidah",
+   "ঝিনাইদহ"
+  ],
+  "kind": "district",
+  "lat": 23.49471,
+  "lng": 89.12547
+ },
+ {
+  "name": "Kushtia",
+  "aliases": [
+   "Kushtia",
+   "কুষ্টিয়া",
+   "কুষ্টিয়া"
+  ],
+  "kind": "district",
+  "lat": 23.94791,
+  "lng": 88.97638
+ },
+ {
+  "name": "Chuadanga",
+  "aliases": [
+   "Chuadanga",
+   "চুয়াডাঙ্গা",
+   "চুয়াডাঙ্গা"
+  ],
+  "kind": "district",
+  "lat": 23.60331,
+  "lng": 88.8244
+ },
+ {
+  "name": "Meherpur",
+  "aliases": [
+   "Meherpur",
+   "মেহেরপুর"
+  ],
+  "kind": "district",
+  "lat": 23.78874,
+  "lng": 88.70199
+ },
+ {
+  "name": "Barishal",
+  "aliases": [
+   "Barishal",
+   "বরিশাল",
+   "Barisal"
+  ],
+  "kind": "district",
+  "lat": 22.47876,
+  "lng": 90.70895
+ },
+ {
+  "name": "Patuakhali",
+  "aliases": [
+   "Patuakhali",
+   "পটুয়াখালী",
+   "পটুয়াখালী"
+  ],
+  "kind": "district",
+  "lat": 22.00842,
+  "lng": 90.38268
+ },
+ {
+  "name": "Bhola",
+  "aliases": [
+   "Bhola",
+   "ভোলা"
+  ],
+  "kind": "district",
+  "lat": 22.14357,
+  "lng": 90.79041
+ },
+ {
+  "name": "Pirojpur",
+  "aliases": [
+   "Pirojpur",
+   "পিরোজপুর"
+  ],
+  "kind": "district",
+  "lat": 22.50956,
+  "lng": 90.00725
+ },
+ {
+  "name": "Barguna",
+  "aliases": [
+   "Barguna",
+   "বরগুনা"
+  ],
+  "kind": "district",
+  "lat": 22.13134,
+  "lng": 90.11724
+ },
+ {
+  "name": "Jhalokathi",
+  "aliases": [
+   "Jhalokathi",
+   "ঝালকাঠি"
+  ],
+  "kind": "district",
+  "lat": 22.56239,
+  "lng": 90.17428
+ },
+ {
+  "name": "Rangpur",
+  "aliases": [
+   "Rangpur",
+   "রংপুর"
+  ],
+  "kind": "district",
+  "lat": 25.63472,
+  "lng": 89.26145
+ },
+ {
+  "name": "Dinajpur",
+  "aliases": [
+   "Dinajpur",
+   "দিনাজপুর"
+  ],
+  "kind": "district",
+  "lat": 25.63756,
+  "lng": 88.725
+ },
+ {
+  "name": "Kurigram",
+  "aliases": [
+   "Kurigram",
+   "কুড়িগ্রাম",
+   "কুড়িগ্রাম"
+  ],
+  "kind": "district",
+  "lat": 25.80597,
+  "lng": 89.64343
+ },
+ {
+  "name": "Gaibandha",
+  "aliases": [
+   "Gaibandha",
+   "গাইবান্ধা"
+  ],
+  "kind": "district",
+  "lat": 25.33984,
+  "lng": 89.53926
+ },
+ {
+  "name": "Nilphamari",
+  "aliases": [
+   "Nilphamari",
+   "নীলফামারী"
+  ],
+  "kind": "district",
+  "lat": 26.02447,
+  "lng": 88.93266
+ },
+ {
+  "name": "Lalmonirhat",
+  "aliases": [
+   "Lalmonirhat",
+   "লালমনিরহাট"
+  ],
+  "kind": "district",
+  "lat": 26.12276,
+  "lng": 89.16211
+ },
+ {
+  "name": "Thakurgaon",
+  "aliases": [
+   "Thakurgaon",
+   "ঠাকুরগাঁও"
+  ],
+  "kind": "district",
+  "lat": 25.93633,
+  "lng": 88.31169
+ },
+ {
+  "name": "Panchagarh",
+  "aliases": [
+   "Panchagarh",
+   "পঞ্চগড়",
+   "পঞ্চগড়"
+  ],
+  "kind": "district",
+  "lat": 26.32094,
+  "lng": 88.54711
+ },
+ {
+  "name": "Mymensingh",
+  "aliases": [
+   "Mymensingh",
+   "ময়মনসিংহ",
+   "ময়মনসিংহ"
+  ],
+  "kind": "district",
+  "lat": 24.72263,
+  "lng": 90.41868
+ },
+ {
+  "name": "Jamalpur",
+  "aliases": [
+   "Jamalpur",
+   "জামালপুর"
+  ],
+  "kind": "district",
+  "lat": 25.00052,
+  "lng": 89.7782
+ },
+ {
+  "name": "Netrokona",
+  "aliases": [
+   "Netrokona",
+   "নেত্রকোনা"
+  ],
+  "kind": "district",
+  "lat": 24.88614,
+  "lng": 90.77939
+ },
+ {
+  "name": "Sherpur",
+  "aliases": [
+   "Sherpur",
+   "শেরপুর"
+  ],
+  "kind": "district",
+  "lat": 25.09348,
+  "lng": 90.09783
+ },
+ {
+  "name": "Mohammadpur",
+  "aliases": [
+   "Mohammadpur",
+   "মোহাম্মদপুর"
+  ],
+  "kind": "area",
+  "lat": 23.76367,
+  "lng": 90.36324
+ },
+ {
+  "name": "Mirpur",
+  "aliases": [
+   "Mirpur",
+   "মিরপুর"
+  ],
+  "kind": "area",
+  "lat": 23.81236,
+  "lng": 90.36409
+ },
+ {
+  "name": "Mirpur 1",
+  "aliases": [
+   "Mirpur 1",
+   "মিরপুর ১",
+   "মিরপুর-১"
+  ],
+  "kind": "area",
+  "lat": 23.80192,
+  "lng": 90.35235
+ },
+ {
+  "name": "Mirpur 2",
+  "aliases": [
+   "Mirpur 2",
+   "মিরপুর ২",
+   "মিরপুর-২"
+  ],
+  "kind": "area",
+  "lat": 23.80634,
+  "lng": 90.35703
+ },
+ {
+  "name": "Mirpur 10",
+  "aliases": [
+   "Mirpur 10",
+   "মিরপুর ১০",
+   "মিরপুর-১০"
+  ],
+  "kind": "area",
+  "lat": 23.80836,
+  "lng": 90.36826
+ },
+ {
+  "name": "Mirpur 12",
+  "aliases": [
+   "Mirpur 12",
+   "মিরপুর ১২",
+   "মিরপুর-১২"
+  ],
+  "kind": "area",
+  "lat": 23.8251,
+  "lng": 90.37067
+ },
+ {
+  "name": "Pallabi",
+  "aliases": [
+   "Pallabi",
+   "পল্লবী"
+  ],
+  "kind": "area",
+  "lat": 23.82499,
+  "lng": 90.35798
+ },
+ {
+  "name": "Kafrul",
+  "aliases": [
+   "Kafrul",
+   "কাফরুল"
+  ],
+  "kind": "area",
+  "lat": 23.78916,
+  "lng": 90.38562
+ },
+ {
+  "name": "Rupnagar",
+  "aliases": [
+   "Rupnagar",
+   "রূপনগর"
+  ],
+  "kind": "area",
+  "lat": 23.81467,
+  "lng": 90.35457
+ },
+ {
+  "name": "Shah Ali",
+  "aliases": [
+   "Shah Ali",
+   "শাহ আলী"
+  ],
+  "kind": "area",
+  "lat": 23.79649,
+  "lng": 90.35991
+ },
+ {
+  "name": "Bhashantek",
+  "aliases": [
+   "Bhashantek",
+   "ভাষানটেক"
+  ],
+  "kind": "area",
+  "lat": 23.81359,
+  "lng": 90.38982
+ },
+ {
+  "name": "Kalshi",
+  "aliases": [
+   "Kalshi",
+   "কালশী"
+  ],
+  "kind": "area",
+  "lat": 23.82182,
+  "lng": 90.37736
+ },
+ {
+  "name": "Dhaka Cantonment",
+  "aliases": [
+   "Dhaka Cantonment",
+   "ক্যান্টনমেন্ট"
+  ],
+  "kind": "area",
+  "lat": 23.80479,
+  "lng": 90.39869
+ },
+ {
+  "name": "Uttara",
+  "aliases": [
+   "Uttara",
+   "উত্তরা"
+  ],
+  "kind": "area",
+  "lat": 23.86933,
+  "lng": 90.39269
+ },
+ {
+  "name": "Khilkhet",
+  "aliases": [
+   "Khilkhet",
+   "খিলক্ষেত"
+  ],
+  "kind": "area",
+  "lat": 23.83513,
+  "lng": 90.43511
+ },
+ {
+  "name": "Kuril",
+  "aliases": [
+   "Kuril",
+   "কুড়িল",
+   "কুড়িল"
+  ],
+  "kind": "area",
+  "lat": 23.81814,
+  "lng": 90.42213
+ },
+ {
+  "name": "Bashundhara Residential Area",
+  "aliases": [
+   "Bashundhara Residential Area",
+   "বসুন্ধরা",
+   "Bashundhara"
+  ],
+  "kind": "area",
+  "lat": 23.81893,
+  "lng": 90.43682
+ },
+ {
+  "name": "Badda",
+  "aliases": [
+   "Badda",
+   "বাড্ডা"
+  ],
+  "kind": "area",
+  "lat": 23.77654,
+  "lng": 90.4463
+ },
+ {
+  "name": "Rampura",
+  "aliases": [
+   "Rampura",
+   "রামপুরা"
+  ],
+  "kind": "area",
+  "lat": 23.76261,
+  "lng": 90.42057
+ },
+ {
+  "name": "Banasree",
+  "aliases": [
+   "Banasree",
+   "বনশ্রী"
+  ],
+  "kind": "area",
+  "lat": 23.76171,
+  "lng": 90.43128
+ },
+ {
+  "name": "Aftabnagar",
+  "aliases": [
+   "Aftabnagar",
+   "আফতাবনগর"
+  ],
+  "kind": "area",
+  "lat": 23.76575,
+  "lng": 90.4452
+ },
+ {
+  "name": "Khilgaon",
+  "aliases": [
+   "Khilgaon",
+   "খিলগাঁও"
+  ],
+  "kind": "area",
+  "lat": 23.75065,
+  "lng": 90.42328
+ },
+ {
+  "name": "Malibagh",
+  "aliases": [
+   "Malibagh",
+   "মালিবাগ"
+  ],
+  "kind": "area",
+  "lat": 23.74707,
+  "lng": 90.41377
+ },
+ {
+  "name": "Mouchak",
+  "aliases": [
+   "Mouchak",
+   "মৌচাক"
+  ],
+  "kind": "area",
+  "lat": 23.7462,
+  "lng": 90.4126
+ },
+ {
+  "name": "Moghbazar",
+  "aliases": [
+   "Moghbazar",
+   "মগবাজার"
+  ],
+  "kind": "area",
+  "lat": 23.74407,
+  "lng": 90.4141
+ },
+ {
+  "name": "Shantinagar",
+  "aliases": [
+   "Shantinagar",
+   "শান্তিনগর"
+  ],
+  "kind": "area",
+  "lat": 23.73854,
+  "lng": 90.41392
+ },
+ {
+  "name": "Kakrail",
+  "aliases": [
+   "Kakrail",
+   "কাকরাইল"
+  ],
+  "kind": "area",
+  "lat": 23.73854,
+  "lng": 90.40715
+ },
+ {
+  "name": "Paltan",
+  "aliases": [
+   "Paltan",
+   "পল্টন"
+  ],
+  "kind": "area",
+  "lat": 23.73176,
+  "lng": 90.41142
+ },
+ {
+  "name": "Motijheel",
+  "aliases": [
+   "Motijheel",
+   "মতিঝিল"
+  ],
+  "kind": "area",
+  "lat": 23.72726,
+  "lng": 90.4212
+ },
+ {
+  "name": "Dilkusha",
+  "aliases": [
+   "Dilkusha",
+   "দিলকুশা"
+  ],
+  "kind": "area",
+  "lat": 23.72716,
+  "lng": 90.41767
+ },
+ {
+  "name": "Gulistan",
+  "aliases": [
+   "Gulistan",
+   "গুলিস্তান"
+  ],
+  "kind": "area",
+  "lat": 23.7249,
+  "lng": 90.41208
+ },
+ {
+  "name": "Chawkbazar",
+  "aliases": [
+   "Chawkbazar",
+   "চকবাজার"
+  ],
+  "kind": "area",
+  "lat": 23.71532,
+  "lng": 90.39544
+ },
+ {
+  "name": "Bangshal",
+  "aliases": [
+   "Bangshal",
+   "বংশাল"
+  ],
+  "kind": "area",
+  "lat": 23.71689,
+  "lng": 90.40601
+ },
+ {
+  "name": "Sutrapur",
+  "aliases": [
+   "Sutrapur",
+   "সূত্রাপুর"
+  ],
+  "kind": "area",
+  "lat": 23.70645,
+  "lng": 90.41687
+ },
+ {
+  "name": "Wari",
+  "aliases": [
+   "Wari",
+   "ওয়ারী",
+   "ওয়ারী"
+  ],
+  "kind": "area",
+  "lat": 23.71866,
+  "lng": 90.4154
+ },
+ {
+  "name": "Gendaria",
+  "aliases": [
+   "Gendaria",
+   "গেন্ডারিয়া",
+   "গেন্ডারিয়া"
+  ],
+  "kind": "area",
+  "lat": 23.70291,
+  "lng": 90.42408
+ },
+ {
+  "name": "Jatrabari",
+  "aliases": [
+   "Jatrabari",
+   "যাত্রাবাড়ী",
+   "যাত্রাবাড়ী"
+  ],
+  "kind": "area",
+  "lat": 23.7094,
+  "lng": 90.43381
+ },
+ {
+  "name": "Demra",
+  "aliases": [
+   "Demra",
+   "ডেমরা"
+  ],
+  "kind": "area",
+  "lat": 23.72849,
+  "lng": 90.4974
+ },
+ {
+  "name": "Kadamtali",
+  "aliases": [
+   "Kadamtali",
+   "কদমতলী"
+  ],
+  "kind": "area",
+  "lat": 23.68518,
+  "lng": 90.44896
+ },
+ {
+  "name": "Shyampur",
+  "aliases": [
+   "Shyampur",
+   "শ্যামপুর"
+  ],
+  "kind": "area",
+  "lat": 23.68619,
+  "lng": 90.43909
+ },
+ {
+  "name": "Keraniganj",
+  "aliases": [
+   "Keraniganj",
+   "কেরানীগঞ্জ"
+  ],
+  "kind": "area",
+  "lat": 23.7005,
+  "lng": 90.38264
+ },
+ {
+  "name": "Hazaribagh",
+  "aliases": [
+   "Hazaribagh",
+   "হাজারীবাগ"
+  ],
+  "kind": "area",
+  "lat": 23.73198,
+  "lng": 90.36841
+ },
+ {
+  "name": "Dhanmondi",
+  "aliases": [
+   "Dhanmondi",
+   "ধানমন্ডি"
+  ],
+  "kind": "area",
+  "lat": 23.74791,
+  "lng": 90.37459
+ },
+ {
+  "name": "Jigatola",
+  "aliases": [
+   "Jigatola",
+   "জিগাতলা"
+  ],
+  "kind": "area",
+  "lat": 23.74032,
+  "lng": 90.37205
+ },
+ {
+  "name": "Science Laboratory",
+  "aliases": [
+   "Science Laboratory",
+   "সায়েন্স ল্যাব",
+   "সায়েন্সল্যাব",
+   "Science Lab"
+  ],
+  "kind": "area",
+  "lat": 23.7388,
+  "lng": 90.3832
+ },
+ {
+  "name": "Nilkhet",
+  "aliases": [
+   "Nilkhet",
+   "নীলক্ষেত"
+  ],
+  "kind": "area",
+  "lat": 23.73294,
+  "lng": 90.38609
+ },
+ {
+  "name": "New Market",
+  "aliases": [
+   "New Market",
+   "নিউমার্কেট",
+   "নিউ মার্কেট"
+  ],
+  "kind": "area",
+  "lat": 23.7334,
+  "lng": 90.3847
+ },
+ {
+  "name": "Azimpur",
+  "aliases": [
+   "Azimpur",
+   "আজিমপুর"
+  ],
+  "kind": "area",
+  "lat": 23.72529,
+  "lng": 90.38346
+ },
+ {
+  "name": "University of Dhaka",
+  "aliases": [
+   "University of Dhaka",
+   "ঢাকা বিশ্ববিদ্যালয়",
+   "ঢাবি"
+  ],
+  "kind": "area",
+  "lat": 23.734,
+  "lng": 90.3928
+ },
+ {
+  "name": "Ramna",
+  "aliases": [
+   "Ramna",
+   "রমনা"
+  ],
+  "kind": "area",
+  "lat": 23.73986,
+  "lng": 90.40227
+ },
+ {
+  "name": "Segunbagicha",
+  "aliases": [
+   "Segunbagicha",
+   "সেগুনবাগিচা"
+  ],
+  "kind": "area",
+  "lat": 23.73403,
+  "lng": 90.40767
+ },
+ {
+  "name": "Kalabagan",
+  "aliases": [
+   "Kalabagan",
+   "কলাবাগান"
+  ],
+  "kind": "area",
+  "lat": 23.74713,
+  "lng": 90.38322
+ },
+ {
+  "name": "Panthapath",
+  "aliases": [
+   "Panthapath",
+   "পান্থপথ"
+  ],
+  "kind": "area",
+  "lat": 23.75054,
+  "lng": 90.39008
+ },
+ {
+  "name": "Farmgate",
+  "aliases": [
+   "Farmgate",
+   "ফার্মগেট"
+  ],
+  "kind": "area",
+  "lat": 23.75815,
+  "lng": 90.38965
+ },
+ {
+  "name": "Tejgaon",
+  "aliases": [
+   "Tejgaon",
+   "তেজগাঁও"
+  ],
+  "kind": "area",
+  "lat": 23.76282,
+  "lng": 90.3913
+ },
+ {
+  "name": "Mohakhali",
+  "aliases": [
+   "Mohakhali",
+   "মহাখালী"
+  ],
+  "kind": "area",
+  "lat": 23.77999,
+  "lng": 90.40832
+ },
+ {
+  "name": "Banani",
+  "aliases": [
+   "Banani",
+   "বনানী"
+  ],
+  "kind": "area",
+  "lat": 23.79032,
+  "lng": 90.4077
+ },
+ {
+  "name": "Gulshan",
+  "aliases": [
+   "Gulshan",
+   "গুলশান"
+  ],
+  "kind": "area",
+  "lat": 23.79218,
+  "lng": 90.41555
+ },
+ {
+  "name": "Gulshan 1",
+  "aliases": [
+   "Gulshan 1",
+   "গুলশান ১",
+   "গুলশান-১"
+  ],
+  "kind": "area",
+  "lat": 23.79121,
+  "lng": 90.41142
+ },
+ {
+  "name": "Gulshan 2",
+  "aliases": [
+   "Gulshan 2",
+   "গুলশান ২",
+   "গুলশান-২"
+  ],
+  "kind": "area",
+  "lat": 23.79689,
+  "lng": 90.4137
+ },
+ {
+  "name": "Baridhara",
+  "aliases": [
+   "Baridhara",
+   "বারিধারা"
+  ],
+  "kind": "area",
+  "lat": 23.80336,
+  "lng": 90.42026
+ },
+ {
+  "name": "Niketan",
+  "aliases": [
+   "Niketan",
+   "নিকেতন"
+  ],
+  "kind": "area",
+  "lat": 23.77332,
+  "lng": 90.40976
+ },
+ {
+  "name": "Shewrapara",
+  "aliases": [
+   "Shewrapara",
+   "শেওড়াপাড়া",
+   "শেওড়াপাড়া"
+  ],
+  "kind": "area",
+  "lat": 23.79243,
+  "lng": 90.37517
+ },
+ {
+  "name": "Kazipara",
+  "aliases": [
+   "Kazipara",
+   "কাজীপাড়া",
+   "কাজীপাড়া"
+  ],
+  "kind": "area",
+  "lat": 23.797,
+  "lng": 90.3735
+ },
+ {
+  "name": "Agargaon",
+  "aliases": [
+   "Agargaon",
+   "আগারগাঁও"
+  ],
+  "kind": "area",
+  "lat": 23.7816,
+  "lng": 90.37623
+ },
+ {
+  "name": "Sher-e-Bangla Nagar",
+  "aliases": [
+   "Sher-e-Bangla Nagar",
+   "শেরেবাংলা নগর",
+   "শেরে বাংলা নগর"
+  ],
+  "kind": "area",
+  "lat": 23.77279,
+  "lng": 90.37568
+ },
+ {
+  "name": "Shyamoli",
+  "aliases": [
+   "Shyamoli",
+   "শ্যামলী"
+  ],
+  "kind": "area",
+  "lat": 23.7744,
+  "lng": 90.36543
+ },
+ {
+  "name": "Kallyanpur",
+  "aliases": [
+   "Kallyanpur",
+   "কল্যাণপুর"
+  ],
+  "kind": "area",
+  "lat": 23.78068,
+  "lng": 90.36133
+ },
+ {
+  "name": "Gabtoli",
+  "aliases": [
+   "Gabtoli",
+   "গাবতলী"
+  ],
+  "kind": "area",
+  "lat": 23.7835,
+  "lng": 90.3445
+ },
+ {
+  "name": "Lalmatia",
+  "aliases": [
+   "Lalmatia",
+   "লালমাটিয়া",
+   "লালমাটিয়া"
+  ],
+  "kind": "area",
+  "lat": 23.75582,
+  "lng": 90.36851
+ },
+ {
+  "name": "Rayer Bazar",
+  "aliases": [
+   "Rayer Bazar",
+   "রায়েরবাজার",
+   "রায়েরবাজার"
+  ],
+  "kind": "area",
+  "lat": 23.74484,
+  "lng": 90.36273
+ },
+ {
+  "name": "Bosila",
+  "aliases": [
+   "Bosila",
+   "বসিলা"
+  ],
+  "kind": "area",
+  "lat": 23.7485,
+  "lng": 90.34311
+ },
+ {
+  "name": "Darus Salam",
+  "aliases": [
+   "Darus Salam",
+   "দারুস সালাম"
+  ],
+  "kind": "area",
+  "lat": 23.77803,
+  "lng": 90.3549
+ },
+ {
+  "name": "Savar",
+  "aliases": [
+   "Savar",
+   "সাভার"
+  ],
+  "kind": "area",
+  "lat": 23.8477,
+  "lng": 90.2587
+ },
+ {
+  "name": "Ashulia",
+  "aliases": [
+   "Ashulia",
+   "আশুলিয়া",
+   "আশুলিয়া"
+  ],
+  "kind": "area",
+  "lat": 23.89699,
+  "lng": 90.32896
+ },
+ {
+  "name": "Tongi",
+  "aliases": [
+   "Tongi",
+   "টঙ্গী"
+  ],
+  "kind": "area",
+  "lat": 23.90849,
+  "lng": 90.398
+ },
+ {
+  "name": "Abdullahpur",
+  "aliases": [
+   "Abdullahpur",
+   "আব্দুল্লাহপুর",
+   "আবদুল্লাহপুর"
+  ],
+  "kind": "area",
+  "lat": 23.8798,
+  "lng": 90.4006
+ },
+ {
+  "name": "Dakshinkhan",
+  "aliases": [
+   "Dakshinkhan",
+   "দক্ষিণখান"
+  ],
+  "kind": "area",
+  "lat": 23.86147,
+  "lng": 90.42645
+ },
+ {
+  "name": "Uttarkhan",
+  "aliases": [
+   "Uttarkhan",
+   "উত্তরখান"
+  ],
+  "kind": "area",
+  "lat": 23.89237,
+  "lng": 90.44171
+ },
+ {
+  "name": "Turag",
+  "aliases": [
+   "Turag",
+   "তুরাগ"
+  ],
+  "kind": "area",
+  "lat": 23.90531,
+  "lng": 90.34606
+ },
+ {
+  "name": "Diabari",
+  "aliases": [
+   "Diabari",
+   "দিয়াবাড়ি",
+   "দিয়াবাড়ী"
+  ],
+  "kind": "area",
+  "lat": 23.87385,
+  "lng": 90.36742
+ },
+ {
+  "name": "Notun Bazar",
+  "aliases": [
+   "Notun Bazar",
+   "নতুন বাজার"
+  ],
+  "kind": "area",
+  "lat": 23.79829,
+  "lng": 90.42397
+ },
+ {
+  "name": "Shahjahanpur",
+  "aliases": [
+   "Shahjahanpur",
+   "শাহজাহানপুর"
+  ],
+  "kind": "area",
+  "lat": 23.74074,
+  "lng": 90.42401
+ },
+ {
+  "name": "Kamalapur",
+  "aliases": [
+   "Kamalapur",
+   "কমলাপুর"
+  ],
+  "kind": "area",
+  "lat": 23.7304,
+  "lng": 90.4248
+ },
+ {
+  "name": "Mugda",
+  "aliases": [
+   "Mugda",
+   "মুগদা"
+  ],
+  "kind": "area",
+  "lat": 23.72912,
+  "lng": 90.43357
+ },
+ {
+  "name": "Basabo",
+  "aliases": [
+   "Basabo",
+   "বাসাবো"
+  ],
+  "kind": "area",
+  "lat": 23.74154,
+  "lng": 90.43193
+ },
+ {
+  "name": "Manda",
+  "aliases": [
+   "Manda",
+   "মান্ডা"
+  ],
+  "kind": "area",
+  "lat": 23.72997,
+  "lng": 90.44004
+ },
+ {
+  "name": "Rayerbag",
+  "aliases": [
+   "Rayerbag",
+   "রায়েরবাগ",
+   "রায়েরবাগ"
+  ],
+  "kind": "area",
+  "lat": 23.69805,
+  "lng": 90.4571
+ },
+ {
+  "name": "Postogola",
+  "aliases": [
+   "Postogola",
+   "পোস্তগোলা"
+  ],
+  "kind": "area",
+  "lat": 23.69178,
+  "lng": 90.4287
+ },
+ {
+  "name": "Elephant Road",
+  "aliases": [
+   "Elephant Road",
+   "এলিফ্যান্ট রোড"
+  ],
+  "kind": "area",
+  "lat": 23.73816,
+  "lng": 90.3874
+ },
+ {
+  "name": "Hatirjheel",
+  "aliases": [
+   "Hatirjheel",
+   "হাতিরঝিল"
+  ],
+  "kind": "area",
+  "lat": 23.76453,
+  "lng": 90.41263
+ },
+ {
+  "name": "Bijoy Sarani",
+  "aliases": [
+   "Bijoy Sarani",
+   "বিজয় সরণি"
+  ],
+  "kind": "area",
+  "lat": 23.76477,
+  "lng": 90.38586
+ },
+ {
+  "name": "Purbachal",
+  "aliases": [
+   "Purbachal",
+   "পূর্বাচল"
+  ],
+  "kind": "area",
+  "lat": 23.85342,
+  "lng": 90.50142
+ },
+ {
+  "name": "Kanchpur",
+  "aliases": [
+   "Kanchpur",
+   "কাঁচপুর"
+  ],
+  "kind": "area",
+  "lat": 23.70621,
+  "lng": 90.52116
+ },
+ {
+  "name": "Fatullah",
+  "aliases": [
+   "Fatullah",
+   "ফতুল্লা"
+  ],
+  "kind": "area",
+  "lat": 23.65035,
+  "lng": 90.47579
+ },
+ {
+  "name": "Siddhirganj",
+  "aliases": [
+   "Siddhirganj",
+   "সিদ্ধিরগঞ্জ"
+  ],
+  "kind": "area",
+  "lat": 23.68497,
+  "lng": 90.516
+ },
+ {
+  "name": "Chashara",
+  "aliases": [
+   "Chashara",
+   "চাষাড়া",
+   "চাষাড়া"
+  ],
+  "kind": "area",
+  "lat": 23.62513,
+  "lng": 90.4984
+ },
+ {
+  "name": "Jurain",
+  "aliases": [
+   "Jurain",
+   "জুরাইন"
+  ],
+  "kind": "area",
+  "lat": 23.69625,
+  "lng": 90.43431
+ },
+ {
+  "name": "Bangla Motor",
+  "aliases": [
+   "Bangla Motor",
+   "বাংলামোটর"
+  ],
+  "kind": "area",
+  "lat": 23.74584,
+  "lng": 90.39494
+ },
+ {
+  "name": "Kawran Bazar",
+  "aliases": [
+   "Kawran Bazar",
+   "কাওরানবাজার"
+  ],
+  "kind": "area",
+  "lat": 23.75174,
+  "lng": 90.39385
+ },
+ {
+  "name": "Dhanmondi 27",
+  "aliases": [
+   "Dhanmondi 27",
+   "ধানমন্ডি ২৭"
+  ],
+  "kind": "area",
+  "lat": 23.7563,
+  "lng": 90.3742
+ },
+ {
+  "name": "Dhanmondi 32",
+  "aliases": [
+   "Dhanmondi 32",
+   "ধানমন্ডি ৩২"
+  ],
+  "kind": "area",
+  "lat": 23.7516,
+  "lng": 90.378
+ },
+ {
+  "name": "Mirpur 11",
+  "aliases": [
+   "Mirpur 11",
+   "মিরপুর ১১",
+   "মিরপুর-১১"
+  ],
+  "kind": "area",
+  "lat": 23.81847,
+  "lng": 90.37446
+ },
+ {
+  "name": "Mirpur 14",
+  "aliases": [
+   "Mirpur 14",
+   "মিরপুর ১৪",
+   "মিরপুর-১৪"
+  ],
+  "kind": "area",
+  "lat": 23.79884,
+  "lng": 90.38471
+ },
+ {
+  "name": "Ibrahimpur",
+  "aliases": [
+   "Ibrahimpur",
+   "ইব্রাহিমপুর"
+  ],
+  "kind": "area",
+  "lat": 23.79539,
+  "lng": 90.38433
+ },
+ {
+  "name": "Matuail",
+  "aliases": [
+   "Matuail",
+   "মাতুয়াইল",
+   "মাতুয়াইল"
+  ],
+  "kind": "area",
+  "lat": 23.70527,
+  "lng": 90.46063
+ },
+ {
+  "name": "Shonir Akhra",
+  "aliases": [
+   "Shonir Akhra",
+   "শনির আখড়া",
+   "শনির আখড়া"
+  ],
+  "kind": "area",
+  "lat": 23.70366,
+  "lng": 90.45088
+ },
+ {
+  "name": "Chankharpul",
+  "aliases": [
+   "Chankharpul",
+   "চানখারপুল"
+  ],
+  "kind": "area",
+  "lat": 23.72313,
+  "lng": 90.39989
+ },
+ {
+  "name": "Hazrat Shahjalal International Airport",
+  "aliases": [
+   "Hazrat Shahjalal International Airport",
+   "বিমানবন্দর",
+   "Airport"
+  ],
+  "kind": "area",
+  "lat": 23.85,
+  "lng": 90.408
+ },
+ {
+  "name": "Sadarghat",
+  "aliases": [
+   "Sadarghat",
+   "সদরঘাট"
+  ],
+  "kind": "area",
+  "lat": 23.7058,
+  "lng": 90.4106
+ },
+ {
+  "name": "Lalbagh",
+  "aliases": [
+   "Lalbagh",
+   "লালবাগ"
+  ],
+  "kind": "area",
+  "lat": 23.7189,
+  "lng": 90.3882
+ },
+ {
+  "name": "Sayedabad",
+  "aliases": [
+   "Sayedabad",
+   "সায়েদাবাদ",
+   "সায়েদাবাদ"
+  ],
+  "kind": "area",
+  "lat": 23.7186,
+  "lng": 90.426
+ },
+ {
+  "name": "Kamrangirchar",
+  "aliases": [
+   "Kamrangirchar",
+   "কামরাঙ্গীরচর"
+  ],
+  "kind": "area",
+  "lat": 23.7158,
+  "lng": 90.3712
+ },
+ {
+  "name": "Shahbagh",
+  "aliases": [
+   "Shahbagh",
+   "শাহবাগ"
+  ],
+  "kind": "area",
+  "lat": 23.7385,
+  "lng": 90.3958
+ },
+ {
+  "name": "Karwan Bazar",
+  "aliases": [
+   "Karwan Bazar",
+   "কারওয়ান বাজার",
+   "কাওরান বাজার"
+  ],
+  "kind": "area",
+  "lat": 23.751,
+  "lng": 90.3935
+ },
+ {
+  "name": "Adabor",
+  "aliases": [
+   "Adabor",
+   "আদাবর"
+  ],
+  "kind": "area",
+  "lat": 23.772,
+  "lng": 90.356
+ },
+ {
+  "name": "Asad Gate",
+  "aliases": [
+   "Asad Gate",
+   "আসাদগেট",
+   "আসাদ গেট"
+  ],
+  "kind": "area",
+  "lat": 23.76,
+  "lng": 90.373
+ },
+ {
+  "name": "Vatara",
+  "aliases": [
+   "Vatara",
+   "ভাটারা"
+  ],
+  "kind": "area",
+  "lat": 23.8065,
+  "lng": 90.429
+ },
+ {
+  "name": "Nadda",
+  "aliases": [
+   "Nadda",
+   "নদ্দা"
+  ],
+  "kind": "area",
+  "lat": 23.81,
+  "lng": 90.422
+ },
+ {
+  "name": "Sabujbagh",
+  "aliases": [
+   "Sabujbagh",
+   "সবুজবাগ"
+  ],
+  "kind": "area",
+  "lat": 23.7375,
+  "lng": 90.4355
+ },
+ {
+  "name": "Bakshibazar",
+  "aliases": [
+   "Bakshibazar",
+   "বকশীবাজার"
+  ],
+  "kind": "area",
+  "lat": 23.724,
+  "lng": 90.394
+ },
+ {
+  "name": "Palashi",
+  "aliases": [
+   "Palashi",
+   "পলাশী"
+  ],
+  "kind": "area",
+  "lat": 23.7275,
+  "lng": 90.389
+ },
+ {
+  "name": "Malibagh Railgate",
+  "aliases": [
+   "Malibagh Railgate",
+   "মালিবাগ রেলগেট"
+  ],
+  "kind": "area",
+  "lat": 23.751,
+  "lng": 90.417
+ },
+ {
+  "name": "Mohakhali Bus Terminal",
+  "aliases": [
+   "Mohakhali Bus Terminal",
+   "মহাখালী বাস টার্মিনাল"
+  ],
+  "kind": "area",
+  "lat": 23.779,
+  "lng": 90.404
+ },
+ {
+  "name": "Gabtoli Bus Terminal",
+  "aliases": [
+   "Gabtoli Bus Terminal",
+   "গাবতলী বাস টার্মিনাল"
+  ],
+  "kind": "area",
+  "lat": 23.7835,
+  "lng": 90.3445
+ },
+ {
+  "name": "Kamalapur Railway Station",
+  "aliases": [
+   "Kamalapur Railway Station",
+   "কমলাপুর রেলস্টেশন"
+  ],
+  "kind": "area",
+  "lat": 23.7317,
+  "lng": 90.4262
+ },
+ {
+  "name": "Technical Mor",
+  "aliases": [
+   "Technical Mor",
+   "টেকনিক্যাল"
+  ],
+  "kind": "area",
+  "lat": 23.782,
+  "lng": 90.355
+ }
+]

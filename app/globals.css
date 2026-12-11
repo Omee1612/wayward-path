@@ -1,0 +1,282 @@
+@import "tailwindcss";
+
+/*
+ * Design system — soft, calm Mediterranean palette.
+ * Every colour in the app comes from these variables.
+ * Contrast rule: white text only on --olive-dark or --danger; dark text (--ink) on everything else.
+ */
+:root {
+  --page: #f7f6f3; /* background */
+  --card: #ffffff;
+  --olive: #79854f; /* accents */
+  --olive-dark: #55602f; /* buttons, links (white text OK, 7:1) */
+  --olive-darker: #454e25; /* hover / pressed */
+  --olive-tint: #eceee3;
+  --dusty: #83969d; /* secondary, selected-route outline (no text on it) */
+  --dusty-tint: #e7ecee;
+  --peach: #d5a181; /* highlights, warnings (dark text, 6:1) */
+  --peach-tint: #f6e9df;
+  --stone: #d4d4d2; /* borders */
+  --sage: #adb096; /* chips, section fills (dark text) */
+  --sage-tint: #eff0e9;
+  --ink: #2b2f26; /* text */
+  --muted: #5a5f51; /* secondary text, ≥ 5.5:1 on --page */
+  --grey: #8a8c85; /* unverified dots */
+  --danger: #c0392b; /* map incidents, danger, SOS only (white text OK) */
+  --danger-dark: #a03024;
+  --danger-tint: #f7e1de;
+  --map-bg: #eeede9;
+  --radius: 14px;
+
+  /* Legacy names still used by pages not yet restyled — mapped onto the new palette. */
+  --sign: var(--olive-dark);
+  --sign-dark: var(--olive-darker);
+  --sign-tint: var(--olive-tint);
+  --on-sign: #ffffff;
+  --signal: var(--peach);
+  --signal-dark: #c88e6b;
+  --signal-tint: var(--peach-tint);
+  --concrete: var(--page);
+  --paper: var(--card);
+  --paper-2: #f1f0ec;
+  --line: var(--stone);
+  --grey-tint: #ececea;
+  color-scheme: light;
+}
+
+@theme inline {
+  --font-sans: var(--font-anek), system-ui, sans-serif;
+  --color-page: var(--page);
+  --color-card: var(--card);
+  --color-olive: var(--olive);
+  --color-olive-dark: var(--olive-dark);
+  --color-olive-darker: var(--olive-darker);
+  --color-olive-tint: var(--olive-tint);
+  --color-dusty: var(--dusty);
+  --color-dusty-tint: var(--dusty-tint);
+  --color-peach: var(--peach);
+  --color-peach-tint: var(--peach-tint);
+  --color-stone: var(--stone);
+  --color-sage: var(--sage);
+  --color-sage-tint: var(--sage-tint);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-grey: var(--grey);
+  --color-danger: var(--danger);
+  --color-danger-dark: var(--danger-dark);
+  --color-danger-tint: var(--danger-tint);
+  --radius-card: var(--radius);
+  /* legacy */
+  --color-sign: var(--sign);
+  --color-sign-dark: var(--sign-dark);
+  --color-sign-tint: var(--sign-tint);
+  --color-on-sign: var(--on-sign);
+  --color-signal: var(--signal);
+  --color-signal-dark: var(--signal-dark);
+  --color-signal-tint: var(--signal-tint);
+  --color-concrete: var(--concrete);
+  --color-paper: var(--paper);
+  --color-paper-2: var(--paper-2);
+  --color-line: var(--line);
+  --color-grey-tint: var(--grey-tint);
+  --radius-sign: var(--radius);
+}
+
+html,
+body {
+  background: var(--page);
+  color: var(--ink);
+  font-family: var(--font-anek), system-ui, sans-serif;
+  font-size: 16px;
+}
+
+/* Page container: up to 1440px wide with 32–48px side padding on desktop */
+.wrap {
+  width: 100%;
+  max-width: 1440px;
+  margin-inline: auto;
+  padding-inline: 1rem;
+}
+@media (min-width: 640px) { .wrap { padding-inline: 1.5rem; } }
+@media (min-width: 1024px) { .wrap { padding-inline: 2rem; } }
+@media (min-width: 1280px) { .wrap { padding-inline: 3rem; } }
+
+/* Headings: simple, bold, normal width */
+.sign-head {
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+}
+.sign-label {
+  font-weight: 600;
+  font-size: 0.875rem;
+}
+
+/* Cards */
+.panel {
+  background: var(--card);
+  border: 1px solid var(--stone);
+  border-radius: var(--radius);
+  box-shadow: 0 1px 2px rgba(43, 47, 38, 0.05), 0 4px 16px rgba(43, 47, 38, 0.04);
+}
+.panel-soft {
+  background: var(--card);
+  border: 1px solid var(--stone);
+  border-radius: var(--radius);
+}
+.sign-plate {
+  background: var(--olive-dark);
+  color: #fff;
+  border-radius: var(--radius);
+}
+
+/* Buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: 44px;
+  padding: 0 1.1rem;
+  border-radius: 12px;
+  border: 1px solid transparent;
+  font-weight: 600;
+  font-size: 1rem;
+  transition: background-color 0.15s, border-color 0.15s, color 0.15s, transform 0.08s;
+  user-select: none;
+}
+.btn:active:not(:disabled) { transform: translateY(1px); }
+.btn:disabled { opacity: 0.5; cursor: not-allowed; }
+.btn-sign { background: var(--olive-dark); color: #fff; }
+.btn-sign:hover:not(:disabled) { background: var(--olive-darker); }
+.btn-signal { background: var(--peach); color: var(--ink); }
+.btn-signal:hover:not(:disabled) { background: #c88e6b; }
+.btn-paper { background: var(--card); color: var(--ink); border-color: var(--stone); }
+.btn-paper:hover:not(:disabled) { background: var(--page); border-color: var(--olive); }
+.btn-danger { background: var(--danger); color: #fff; }
+.btn-danger:hover:not(:disabled) { background: var(--danger-dark); }
+
+/* Chips (44px tap target) */
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  min-height: 44px;
+  padding: 0 1rem;
+  border: 1px solid var(--stone);
+  border-radius: 999px;
+  background: var(--card);
+  color: var(--ink);
+  font-weight: 600;
+  font-size: 0.9375rem;
+  transition: background-color 0.15s, border-color 0.15s;
+}
+.chip:hover { border-color: var(--olive); }
+.chip[aria-pressed="true"],
+.chip[aria-checked="true"] { background: var(--sage); border-color: var(--olive); color: var(--ink); }
+
+.field {
+  width: 100%;
+  min-height: 48px;
+  padding: 0 0.9rem;
+  border: 1px solid var(--stone);
+  border-radius: 12px;
+  background: var(--card);
+  color: var(--ink);
+  font-size: 1rem;
+  transition: border-color 0.15s;
+}
+.field:hover { border-color: var(--sage); }
+.field:focus { border-color: var(--olive-dark); outline: none; }
+.field::placeholder { color: var(--muted); opacity: 0.85; }
+textarea.field { padding: 0.7rem 0.9rem; }
+
+::selection { background: var(--peach); color: var(--ink); }
+:focus-visible { outline: 3px solid var(--olive-dark); outline-offset: 2px; }
+.field:focus-visible { outline: 3px solid var(--olive-dark); outline-offset: 1px; }
+* { scrollbar-width: thin; scrollbar-color: var(--stone) transparent; }
+
+/* ---------------- map ---------------- */
+.leaflet-container { background: var(--map-bg); font-family: inherit; }
+.map-tiles { filter: none; } /* plain tiles, no tint */
+.leaflet-tooltip {
+  background: var(--card);
+  color: var(--ink);
+  border: 1px solid var(--stone);
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(43, 47, 38, 0.12);
+  font-weight: 600;
+  font-size: 14px;
+}
+.leaflet-control-attribution { background: rgba(255, 255, 255, 0.9) !important; color: var(--muted) !important; }
+.leaflet-control-attribution a { color: var(--olive-dark) !important; }
+.leaflet-bar { border: 1px solid var(--stone) !important; border-radius: 10px !important; overflow: hidden; box-shadow: none !important; }
+.leaflet-bar a { color: var(--ink) !important; width: 40px !important; height: 40px !important; line-height: 40px !important; }
+
+/* Legacy incident pin (map page, until restyled) */
+.pin-incident { display: grid; place-items: center; width: 26px; height: 26px; border-radius: 999px; border: 2px solid #fff; box-shadow: 0 1px 3px rgba(0,0,0,.3); color: #fff; }
+.pin-incident svg { width: 14px; height: 14px; }
+.pin-verified { background: var(--danger); }
+.pin-likely { background: var(--danger); opacity: 0.75; }
+.pin-unverified { background: var(--grey); }
+.pin-debunked { background: var(--grey); }
+.pin-old { opacity: 0.55; }
+.pin-selected { box-shadow: 0 0 0 3px var(--peach), 0 0 0 5px var(--ink); }
+
+.pin-ab {
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 999px;
+  border: 3px solid #fff;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.35);
+  font-weight: 700;
+  font-size: 14px;
+}
+.pin-a { background: var(--olive-dark); color: #fff; }
+.pin-b { background: var(--ink); color: #fff; }
+.pin-me { width: 18px; height: 18px; border-radius: 999px; background: #3b78c2; border: 3px solid #fff; box-shadow: 0 0 0 1px var(--ink); }
+
+.ripple { width: 26px; height: 26px; border-radius: 999px; border: 3px solid var(--peach); animation: ripple 1.6s ease-out 4; }
+@keyframes ripple { 0% { transform: scale(0.8); opacity: 1; } 100% { transform: scale(2.6); opacity: 0; } }
+
+/* Landing: the route line draws itself once on load */
+.route-draw { stroke-dasharray: 4000; stroke-dashoffset: 4000; animation: route-draw 2.2s ease-out 0.3s forwards; }
+@keyframes route-draw { to { stroke-dashoffset: 0; } }
+.pin-drop { animation: pin-drop 0.5s ease-out backwards; }
+@keyframes pin-drop { from { transform: translateY(-20px); opacity: 0; } to { transform: none; opacity: 1; } }
+
+/* ---------------- small motion ---------------- */
+.live-dot { display: inline-block; width: 8px; height: 8px; border-radius: 999px; background: var(--danger); animation: live 1.6s infinite; }
+@keyframes live { 50% { opacity: 0.35; } }
+
+.spinner {
+  display: inline-block;
+  width: 14px;
+  height: 14px;
+  border: 2px solid currentColor;
+  border-right-color: transparent;
+  border-radius: 9999px;
+  animation: spin 0.7s linear infinite;
+  vertical-align: -2px;
+}
+@keyframes spin { to { transform: rotate(360deg); } }
+
+.row-new { animation: row-new 1.2s ease-out; }
+@keyframes row-new { from { background: var(--peach-tint); } to { background: transparent; } }
+.toast-in { animation: toast-in 0.2s ease-out; }
+@keyframes toast-in { from { transform: translateY(8px); opacity: 0; } to { transform: none; opacity: 1; } }
+.mic-live { animation: mic 1.2s ease-in-out infinite; }
+@keyframes mic { 50% { box-shadow: 0 0 0 8px rgba(213, 161, 129, 0.45); } }
+
+/* SOS strobe: red/dark at 2 Hz (kept under 3 Hz, the common photosensitivity threshold); tap to stop */
+.strobe { animation: strobe 0.5s steps(1) infinite; }
+@keyframes strobe { 0% { background: rgba(192, 57, 43, 0.95); } 50% { background: rgba(43, 47, 38, 0.95); } }
+
+@media (prefers-reduced-motion: reduce) {
+  .ripple, .live-dot, .spinner, .row-new, .toast-in, .mic-live, .pin-drop { animation: none; }
+  .route-draw { animation: none; stroke-dashoffset: 0; }
+  .strobe { animation: none; background: rgba(192, 57, 43, 0.92); }
+  .btn, .chip, .field { transition: none; }
+}
