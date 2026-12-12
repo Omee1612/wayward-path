@@ -1,4 +1,4 @@
-# Vigilance — সতর্ক পথ
+# Wayward Path · সত্যপথ
 
 > **AI reads Bangladesh's news and social media every few minutes, checks whether each post is real, maps every crime and road accident it can verify, and plans you a route that stays safe — not just now, but at the hour you travel. And if something does happen, one button sends an SOS — even with no internet.**
 
@@ -12,7 +12,7 @@ TechArenaX Vibe Coding Challenge — Season 01
 - **7,359 people died in road crashes in Bangladesh in 2025** (Road Safety Foundation). Motorcycles ≈ 36% of deaths, pedestrians ≈ 21%.
 - Snatching (ছিনতাই), mugging and robbery are a daily fear in Dhaka — a recent study reported nearly half of Dhaka residents fear attack or snatching.
 - This information **already exists** — it is published in the news every day. But it is scattered across dozens of outlets, buried in articles, and never reaches the person deciding *which road to take home at 11 PM*.
-- Even the Road Safety Foundation builds its statistics by **reading newspapers by hand**. Vigilance does that automatically, in near-realtime, and turns it into routes.
+- Even the Road Safety Foundation builds its statistics by **reading newspapers by hand**. Wayward Path · সত্যপথ does that automatically, in near-realtime, and turns it into routes.
 
 ## 2. Target users
 
@@ -152,7 +152,7 @@ A single unverified post **can never** turn a road red on its own — this preve
 6. **Stable & Consistent Route Score** (what makes this different from every "safety map")
    - Score each route not just for *right now*, but across **every hour of the day** and **the last 4 weeks**.
    - Prefer the route that is **reliably** safe over one that is only safe at this moment.
-   - Shown as a **Vigilance Score 0–100** + a small 24-hour risk sparkline per route.
+   - Shown as a **Shottopoth Score 0–100** + a small 24-hour risk sparkline per route.
 
 7. **Time Slider** — drag departure time 4 PM → 11 PM and watch the heatmap shift and the recommended route **morph onto different roads**.
 
@@ -181,7 +181,7 @@ A single unverified post **can never** turn a road red on its own — this preve
 
 The map and routes help you **avoid** danger. SOS is for when it happens anyway — a snatching, a crash, harassment — often exactly when your data is off, your balance is zero, or the signal is weak.
 
-Vigilance is a **PWA** (installable web app). A service worker caches the app, so it **opens and runs with no internet**. GPS works without internet too.
+Wayward Path · সত্যপথ is a **PWA** (installable web app). A service worker caches the app, so it **opens and runs with no internet**. GPS works without internet too.
 
 ### How SOS gets out — falls back automatically, best channel first
 
@@ -198,7 +198,7 @@ Vigilance is a **PWA** (installable web app). A service worker caches the app, s
 2. **Silent SOS** — sends everything without siren or screen change, for robbery or harassment where an alarm could make things worse.
 3. **Siren + strobe** — maximum-volume alarm and flashing screen to draw attention. Works fully offline.
 4. **Bystander QR** — full-screen QR code holding the SOS message, location and contact numbers. Anyone nearby scans it and sends it from *their* phone.
-5. **Sound relay (data-over-sound)** — the phone broadcasts the SOS and coordinates as a short audio chirp (`ggwave` library). Any nearby phone with Vigilance open **hears it, shows the alert, and relays it** to the server when it has network. Phone-to-phone, no internet, no signal, no pairing. Range is a few metres, so it's for a room, a bus or a stuck lift, not a whole street. **The demo wow moment for SOS.**
+5. **Sound relay (data-over-sound)** — the phone broadcasts the SOS and coordinates as a short audio chirp (`ggwave` library). Any nearby phone with Wayward Path · সত্যপথ open **hears it, shows the alert, and relays it** to the server when it has network. Phone-to-phone, no internet, no signal, no pairing. Range is a few metres, so it's for a room, a bus or a stuck lift, not a whole street. **The demo wow moment for SOS.**
 6. **Safe-walk timer (dead man's switch)** — "I'll be home by 11:30." Set while online; it runs **on the server**. If you don't check in, contacts get your last known location and route. **Works even if the phone is snatched or switched off** — directly relevant to snatching.
 7. **Evidence recorder** — optional audio recording saved on the phone, uploaded when back online.
 8. **Offline essentials** — cached map tiles for your area plus nearest police stations and hospitals, available with no connection.
@@ -229,7 +229,7 @@ mode_weight    = per-mode table (walk: snatching 1.0, accident 0.4 … ; bike: a
 stability(r)   = std-dev of risk(r, ·) across 24 hours and across the last 4 weekly buckets
 
 final(r)       = risk(r, h) + λ·stability(r) + μ·extra_minutes(r)
-Vigilance Score = 100 − normalised(final)
+Shottopoth Score = 100 / (1 + final / 4)
 ```
 
 The LLM then writes the human explanation from the top contributing incidents.
@@ -238,14 +238,14 @@ Optional: pass the worst hotspot clusters as `avoid_polygons` to OpenRouteServic
 ## 9. Screens
 
 1. **Map (home)** — full-screen Bangladesh map, heatmap, live feed panel, filter chips (incl. verification status).
-2. **Route planner** — A/B inputs, mode toggle, time slider, 3 route cards (time, Vigilance Score, sparkline, AI explanation).
+2. **Route planner** — A/B inputs, mode toggle, time slider, 3 route cards (time, Shottopoth Score, sparkline, AI explanation).
 3. **Incident detail** — summary, severity, time, **authenticity score + reasons**, all sources (news + posts).
 4. **"Is this real?"** — paste link / upload screenshot → authenticity result.
 5. **SOS** — always one tap away (floating red button on every screen): hold-to-SOS, silent mode, siren, QR, 999, safe-walk timer, trusted contacts.
 6. **Area card** — stats + AI brief.
 7. **About / Honesty page** — data sources, how verification works, limitations.
 
-Bangla-first UI with English toggle · large tap targets · works on a cheap Android phone · dark map theme for the night-time "vigilance" look.
+Bangla-first UI with English toggle · large tap targets · works on a cheap Android phone · road-sign paper theme (`#F7F6F3`) with dark olive accents and red reserved for SOS.
 
 ## 10. Tech stack
 
@@ -305,7 +305,7 @@ safewalks  (id, user_id, due_at, route_json, last_lat, last_lng, status[active|c
 
 ## 13. Judging fit
 
-| Criterion | Weight | How Vigilance scores |
+| Criterion | Weight | How Wayward Path · সত্যপথ scores |
 |---|---|---|
 | Problem Solving & Relevance | 25% | Daily, national, personal pain (crime, crashes **and** viral rumours); avoid danger *and* get help when it happens; backed by RSF numbers |
 | Functionality & Completeness | 25% | Real feeds, real social sources, real routing, real live pins, SOS that works with data off — nothing faked |

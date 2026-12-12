@@ -1,6 +1,6 @@
-# Vigilance — Development Phases
+# Wayward Path · সত্যপথ — Development Phases
 
-Companion to [VIGILANCE_CONCEPT.md](VIGILANCE_CONCEPT.md). "Vigilance" is the code name — swap in the final Bangla name (e.g. সজাগ / সত্যপথ) in Phase 6.
+Companion to [VIGILANCE_CONCEPT.md](VIGILANCE_CONCEPT.md). ("Vigilance" was the early working code name for Wayward Path · সত্যপথ.)
 
 > **Status (11 Dec):** Phases 0–5 are built and Phase 6's written parts are done ([README.md](README.md), [SUBMISSION.md](SUBMISSION.md)). What's left needs your accounts and phones: add the API keys, deploy, link a Telegram contact, test the sound relay on two real phones, record the video, push, and submit. The cut-list items not built: evidence recorder, recycled-image hash, Web Push.
 
@@ -119,8 +119,8 @@ Companion to [VIGILANCE_CONCEPT.md](VIGILANCE_CONCEPT.md). "Vigilance" is the co
 
 **Do**
 - Search/click start and end points; call OpenRouteService directions with `alternative_routes` (fallback OSRM).
-- `lib/route/score.ts`: the formula in concept §8 — incidents within 150 m × severity × mode weight × recency × time match × geo confidence × trust; stability across 24 h + 4 weeks; Vigilance Score 0–100.
-- Route cards: duration, Vigilance Score, 24-hour risk sparkline.
+- `lib/route/score.ts`: the formula in concept §8 — incidents within 150 m × severity × mode weight × recency × time match × geo confidence × trust; stability across 24 h + 4 weeks; Shottopoth Score 0–100.
+- Route cards: duration, Shottopoth Score, 24-hour risk sparkline.
 - Mode toggle (walk / motorbike / car) and **time slider** (re-scores live, best route switches).
 - Cache route responses; pre-test 3 demo A→B pairs (e.g. Farmgate → Uttara).
 

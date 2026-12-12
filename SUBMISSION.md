@@ -9,11 +9,11 @@ Everything for the Google Form, the demo video and the last checks. Fill the `[ 
 
 | # | Field | Answer |
 |---|---|---|
-| 01 | Team name and Team ID | [team name] · [Team ID from the confirmation email] |
+| 01 | Team name and Team ID | capy_buni (Nazifa Jahan, Sajid Alam Chowdhury Omi) · [Team ID from the confirmation email] |
 | 02 | Team leader's email | [the email used at registration] |
-| 03 | Project title | **Wayward Path — সত্যপথ** |
+| 03 | Project title | **Wayward Path · সত্যপথ** |
 | 03 | Short description | see below |
-| 04 | Live web app URL | [https://….vercel.app] |
+| 04 | Live web app URL | https://wayward-path.vercel.app |
 | 05 | GitHub repository URL | [https://github.com/…/vigilance] |
 | 06 | Final commit URL | [https://github.com/…/vigilance/commit/<sha>] — copy after the last push |
 | 07 | Demo video URL | [YouTube unlisted / Google Drive link — set to "anyone with the link"] |
